@@ -3,10 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yamuna Vihar, Jhajhar | Residential Plots Near Noida International Airport</title>
-<meta name="description" content="Yamuna Vihar, Jhajhar by AGY Homes: a 10-acre gated plotted township in Sector-3, Yamuna Authority (YEIDA), near Noida International Airport, Jewar. Plots from 22 to 150 sq. yd.">
+<title>Yamuna Vihar, Jhajhar | Residential Plots Near Noida International Airport | Shreeji Properties</title>
+<meta name="description" content="Yamuna Vihar, Jhajhar by Shreeji Properties: a 10-acre gated plotted township in Sector-3, Yamuna Authority (YEIDA), near Noida International Airport, Jewar. Plots from 22 to 150 sq. yd.">
 <meta name="theme-color" content="#025b30">
-<link rel="icon" href="images/logo.png">
+<meta name="application-name" content="Shreeji Properties">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shreeji Properties">
+<meta property="og:title" content="Yamuna Vihar, Jhajhar | Shreeji Properties">
+<meta property="og:description" content="Residential plots near Noida International Airport, Jewar: a 10-acre gated township in YEIDA Sector-3 by Shreeji Properties.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* Plus Jakarta Sans (SIL OFL 1.1, see fonts/OFL-LICENSE.txt), self-hosted */
@@ -66,7 +71,7 @@ section{padding:clamp(4rem,8vw,6.5rem) 0;scroll-margin-top:72px}
 .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:72px}
 .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--ink)}
-.brand img{height:44px;width:auto}
+.brand-mark{flex:none;width:42px;height:42px;border-radius:10px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.3rem;line-height:1}
 .brand strong{display:block;font-size:1.05rem;line-height:1.2}
 .brand small{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
 .menu{display:flex;align-items:center;gap:1.75rem;list-style:none;padding:0}
@@ -149,23 +154,20 @@ tbody th{font-weight:600}
 .total span{color:var(--muted);font-weight:500}
 
 /* Location */
-.map-frame{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:420px;background:var(--soft)}
-.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.map-label{position:absolute;left:.75rem;top:.75rem;z-index:1;display:inline-flex;align-items:center;gap:.4rem;background:#fff;color:var(--ink);font-size:.9rem;font-weight:600;padding:.45rem .75rem;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.12)}
-.map-label .ic{width:18px;height:18px;color:var(--brand)}
+.loc-pending{display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px dashed #7b877f;border-radius:var(--radius);padding:1.5rem}
+.loc-pending .ic{width:28px;height:28px;color:var(--brand);margin-top:.1rem}
+.loc-pending p{color:var(--muted);margin-top:.3rem}
+.pending-note{display:flex;gap:.75rem;align-items:flex-start;background:var(--brand-tint);border-radius:var(--radius);padding:1rem 1.1rem;margin-top:1.5rem;font-size:1rem}
+.pending-note .ic{color:var(--brand);margin-top:.1rem}
+fieldset.form-fields{border:0;padding:0;margin:0;min-width:0;display:grid;gap:1.1rem}
+fieldset.form-fields:disabled{opacity:.55}
+[hidden]{display:none!important}
+.quick:not(:has(li:not([hidden]))){display:none}
 .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:stretch}
 .connect{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.5rem}
 .connect li{border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1rem}
 .connect b{display:block}
 .connect span{color:var(--muted);font-size:.98rem}
-
-/* Builder */
-.services{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.5rem;margin-top:1.75rem}
-.services li{display:flex;gap:.7rem;align-items:center;font-weight:500}
-.services .ic{color:var(--brand)}
-.person{display:flex;gap:1rem;align-items:flex-start;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
-.avatar{flex:none;width:52px;height:52px;border-radius:50%;background:var(--brand-tint);color:var(--brand);display:grid;place-items:center;font-weight:700}
-.person p{color:var(--muted);font-size:1rem;margin-top:.2rem}
 
 /* Contact */
 .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:start}
@@ -197,7 +199,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .foot-top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
 .foot-top nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;padding:0}
 .foot-brand{display:flex;align-items:center;gap:.75rem;color:#fff;font-weight:600}
-.foot-brand img{height:40px;background:#fff;border-radius:8px;padding:3px 6px}
+.foot-brand .brand-mark{width:36px;height:36px;font-size:1.1rem;background:#fff;color:var(--brand)}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.25rem;font-size:.9rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem}
 .foot-bottom p{max-width:none}
 
@@ -250,7 +252,7 @@ body.no-scroll{overflow:hidden}
   .brand small{display:none}
   .hero-actions .btn{flex:1 1 100%}
   .facts b{font-size:1.25rem}
-  .features,.services,.row2,.installments{grid-template-columns:1fr}
+  .features,.row2,.installments{grid-template-columns:1fr}
   .anchors{grid-template-columns:1fr}
   .anchors li{padding:1.25rem 0!important;border-right:0!important}
   .amenities{grid-template-columns:1fr 1fr}
@@ -259,7 +261,6 @@ body.no-scroll{overflow:hidden}
   th,td{padding:.75rem .9rem}
   tbody th{white-space:normal;min-width:9rem}
   .plan-grid th,.plan-grid td{white-space:normal;min-width:0}
-  .map-frame{min-height:340px}
   .viewer{width:100vw;max-height:100vh;height:100vh;border-radius:0}
   .viewer-bar h2{font-size:.95rem}
   .viewer-tools .btn span{display:none}
@@ -295,14 +296,8 @@ body.no-scroll{overflow:hidden}
   <symbol id="i-river" viewBox="0 0 24 24"><path d="M2 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 15l2 2 4-4"/></symbol>
-  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 21v-4h6v4M8 7h2M14 7h2M8 11h2M14 11h2"/></symbol>
-  <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
-  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 22v-5M6 17h12l-3.5-5H16l-4-8-4 8h1.5z"/></symbol>
-  <symbol id="i-pipe" viewBox="0 0 24 24"><path d="M3 8h8a4 4 0 0 1 4 4v9M3 13h7v8"/><path d="M14 21h6"/></symbol>
-  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></symbol>
   <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
 </svg>
 
@@ -310,9 +305,9 @@ body.no-scroll{overflow:hidden}
 
 <header class="site-header">
   <div class="wrap nav">
-    <a href="#home" class="brand" aria-label="Yamuna Vihar, Jhajhar home">
-      <img src="images/logo.png" alt="AGY Homes" width="206" height="119">
-      <span><strong>Yamuna Vihar</strong><small>Jhajhar · YEIDA Sector-3</small></span>
+    <a href="#home" class="brand">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span><strong>Shreeji Properties</strong><small>Yamuna Vihar, Jhajhar · YEIDA Sector-3</small></span>
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu">
       <svg class="ic"><use href="#i-menu"/></svg>
@@ -323,7 +318,6 @@ body.no-scroll{overflow:hidden}
       <li><a href="#plots">Plots</a></li>
       <li><a href="#payment">Payment</a></li>
       <li><a href="#location">Location</a></li>
-      <li><a href="#builder">Builder</a></li>
       <li><a href="#contact" class="btn btn-primary">Enquire</a></li>
     </ul>
   </div>
@@ -336,7 +330,7 @@ body.no-scroll{overflow:hidden}
   <div class="hero-text">
     <span class="kicker">Yamuna Vihar · Jhajhar, YEIDA Sector-3</span>
     <h1 id="hero-title">Residential plots near Noida International Airport</h1>
-    <p>A 10-acre gated township by AGY Homes in the Yamuna Authority area, close to the Jewar airport, Film City and the Yamuna Expressway.</p>
+    <p>A 10-acre gated township by Shreeji Properties in the Yamuna Authority area, close to the Jewar airport, Film City and the Yamuna Expressway.</p>
     <div class="hero-actions">
       <a href="#contact" class="btn btn-primary">Enquire about plots <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="#plots" class="btn btn-on-dark">View plot plan</a>
@@ -357,7 +351,7 @@ body.no-scroll{overflow:hidden}
     <div class="reveal">
       <span class="kicker">Overview</span>
       <h2 id="overview-title">A gated plotted township in YEIDA Sector-3</h2>
-      <p class="intro">Yamuna Vihar is in Jhajhar village abadi, near the Noida International Airport, Film City and YEIDA's industrial sectors. AGY Homes offers it as an affordable way to own land in the Yamuna Authority area.</p>
+      <p class="intro">Yamuna Vihar is in Jhajhar village abadi, near the Noida International Airport, Film City and YEIDA's industrial sectors. Shreeji Properties offers it as an affordable way to own land in the Yamuna Authority area.</p>
       <ul class="features">
         <li><svg class="ic" aria-hidden="true"><use href="#i-gate"/></svg>Gated entry</li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>24/7 security</li>
@@ -520,18 +514,11 @@ body.no-scroll{overflow:hidden}
       <h2 id="loc-title">Between Rabupura and Jewar, off the Yamuna Expressway</h2>
       <p class="intro">Jhajhar connects to Noida, Greater Noida, Bulandshahr and the Eastern Peripheral Expressway.</p>
     </div>
-    <div class="loc-grid">
-      <div class="map-frame reveal">
-        <span class="map-label"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Map shows Jhajhar village</span>
-        <!-- Approximate area on purpose (village-level). "Get directions" below uses the exact site link. -->
-        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Jhajhar village, Gautam Buddha Nagar" src="https://maps.google.com/maps?q=Jhajhar%2C%20Gautam%20Buddha%20Nagar%2C%20Uttar%20Pradesh&amp;z=13&amp;output=embed"></iframe>
-      </div>
-      <div class="reveal">
-        <button class="zoom" type="button" data-full="images/location-plan.jpg" data-title="Location plan">
-          <img src="images/location-plan.jpg" alt="Location plan showing Yamuna Vihar at Jhajhar, near Rabupura, Jewar, the Yamuna Expressway and the airport phases" width="1800" height="1274" loading="lazy">
-          <span class="zoom-hint"><svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg>Enlarge</span>
-        </button>
-      </div>
+    <!-- Map, location plan and directions removed until the correct site location is confirmed.
+         The location plan image is kept outside the site in yamuna-vihar-pending/. -->
+    <div class="loc-pending reveal" role="note">
+      <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+      <div><h3>Exact site location coming soon</h3><p>We're confirming the precise location of the site. A map and directions will be added here once it's confirmed.</p></div>
     </div>
     <ul class="connect reveal">
       <li><b>Noida International Airport</b><span>Jewar</span></li>
@@ -539,73 +526,30 @@ body.no-scroll{overflow:hidden}
       <li><b>Film City</b><span>YEIDA Sector 21</span></li>
       <li><b>Industrial sectors</b><span>28, 29, 32, 33</span></li>
     </ul>
-    <p style="margin-top:2rem"><a class="btn btn-primary" data-directions href="https://maps.app.goo.gl/edvSZLg2cKbaitiJA" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Get directions to the site<span class="sr-only">(opens Google Maps)</span></a></p>
-  </div>
-</section>
-
-<!-- BUILDER -->
-<section id="builder" aria-labelledby="builder-title">
-  <div class="wrap split" style="align-items:start">
-    <div class="reveal">
-      <span class="kicker">Construction partner</span>
-      <h2 id="builder-title">M S Construction Co.</h2>
-      <p class="intro">A Noida construction firm, founded in 2021, that builds industrial, institutional, commercial and housing projects. Most of its clients have come back with repeat orders.</p>
-      <ul class="services">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg>Civil and structural works</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-plug"/></svg>Electrical and sanitary</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-road"/></svg>Road and site development</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-pipe"/></svg>Sewage and water works</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-cog"/></svg>Engineering fabrication</li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg>Horticulture</li>
-      </ul>
-      <div class="person">
-        <span class="avatar" aria-hidden="true">MS</span>
-        <div><strong>Mohit Singh, Managing Director</strong><p>Civil engineering graduate with 10 years of experience in India and abroad on industrial, commercial, residential and institutional projects.</p></div>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="table-wrap">
-        <table>
-          <caption>Current projects (₹10.5 Cr in hand)</caption>
-          <thead><tr><th scope="col">Client</th><th scope="col" class="num">Value</th><th scope="col">Started</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">New Okhla Industrial Development Authority</th><td class="num">₹165 L</td><td>Dec 2021</td></tr>
-            <tr><th scope="row">Milestones Engineering</th><td class="num">₹158 L</td><td>Sep 2023</td></tr>
-            <tr><th scope="row">Govt. Primary &amp; Upper Primary School</th><td class="num">₹145 L</td><td>Sep 2022</td></tr>
-            <tr><th scope="row">LG Electronics India</th><td class="num">₹120 L</td><td>Oct 2021</td></tr>
-            <tr><th scope="row">Govt. Institute of Medical Sciences</th><td class="num">₹105 L</td><td>Jan 2023</td></tr>
-            <tr><th scope="row">The Grand Venice Mall</th><td class="num">₹90 L</td><td>Aug 2021</td></tr>
-            <tr><th scope="row">Addverb Technologies</th><td class="num">₹85 L</td><td>Jan 2022</td></tr>
-            <tr><th scope="row">Hope Foundation</th><td class="num">₹70 L</td><td>Mar 2022</td></tr>
-            <tr><th scope="row">Fhilip Spaces Technology Labs</th><td class="num">₹57 L</td><td>Apr 2023</td></tr>
-            <tr><th scope="row">Fambo Innovation</th><td class="num">₹55 L</td><td>Jun 2022</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="soft" aria-labelledby="contact-title">
+<section id="contact" aria-labelledby="contact-title">
   <div class="wrap contact-grid">
     <div class="reveal">
       <span class="kicker">Contact</span>
       <h2 id="contact-title">Ask about a plot or book a site visit</h2>
       <p class="intro">Tell us what you're looking for and we'll reply with availability, prices and a visit time.</p>
       <ul class="quick">
-        <li><a data-tel href="tel:+919312150006"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call</small><strong data-phone-text>+91 93121 50006</strong></span></a></li>
-        <li><a data-wa href="https://wa.me/919312150006" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span><small>WhatsApp</small><strong>Message us</strong></span></a></li>
-        <li><a href="mailto:msconstruction0089@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small><strong>msconstruction0089@gmail.com</strong></span></a></li>
+        <li data-requires-phone hidden><a data-tel href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call</small><strong data-phone-text></strong></span></a></li>
+        <li data-requires-phone hidden><a data-wa href="#contact" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span><small>WhatsApp</small><strong>Message us</strong></span></a></li>
       </ul>
-      <div class="offices">
-        <div><h3>AGY Homes, corporate office</h3><p>717, Tower-1, Assotech Business Cresterra, Sector-135, Noida, Uttar Pradesh 201305 · <a href="https://www.agyhomes.com" target="_blank" rel="noopener">agyhomes.com</a></p></div>
-        <div><h3>M S Construction Co.</h3><p>C-126, Sector-50, Noida, Uttar Pradesh 201301 (registered office)<br>Dadri Road Main Market, Barola, Sector-49, Noida 201303</p></div>
+      <p class="pending-note" data-phone-pending><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>Our phone and WhatsApp number will be added here soon.</span></p>
+      <div class="offices" style="margin-top:2rem">
         <div><h3>Project site</h3><p>Yamuna Vihar, Jhajhar, Sector-3, Yamuna Authority (YEIDA), Gautam Buddha Nagar, U.P.</p></div>
       </div>
     </div>
     <form id="enquiry" class="reveal" novalidate>
       <h3>Send an enquiry</h3>
+      <p class="pending-note" data-phone-pending style="margin-top:0"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Online enquiries will open once our contact number is confirmed.</span></p>
+      <fieldset class="form-fields" disabled>
+      <legend class="sr-only">Enquiry details</legend>
       <div class="row2">
         <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
@@ -633,8 +577,9 @@ body.no-scroll{overflow:hidden}
       </div>
       <div class="field"><label for="f-msg">Message <span class="hint">(optional)</span></label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
       <button class="btn btn-primary" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Send via WhatsApp</button>
+      </fieldset>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      <p class="note" style="margin-top:0">This opens WhatsApp with your message filled in. Prefer to talk? Call <a data-tel href="tel:+919312150006" data-phone-text>+91 93121 50006</a>.</p>
+      <p class="note" data-requires-phone hidden style="margin-top:0">This opens WhatsApp with your message filled in. Prefer to talk? Call <a data-tel href="#contact" data-phone-text></a>.</p>
     </form>
   </div>
 </section>
@@ -644,20 +589,20 @@ body.no-scroll{overflow:hidden}
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-top">
-      <span class="foot-brand"><img src="images/logo.png" alt="" width="206" height="119">Yamuna Vihar, Jhajhar</span>
+      <span class="foot-brand"><span class="brand-mark" aria-hidden="true">S</span>Shreeji Properties</span>
       <nav aria-label="Footer"><ul>
         <li><a href="#overview">Overview</a></li><li><a href="#why-jewar">Why Jewar</a></li><li><a href="#plots">Plots</a></li>
-        <li><a href="#payment">Payment</a></li><li><a href="#location">Location</a></li><li><a href="#builder">Builder</a></li><li><a href="#contact">Contact</a></li>
+        <li><a href="#payment">Payment</a></li><li><a href="#location">Location</a></li><li><a href="#contact">Contact</a></li>
       </ul></nav>
     </div>
     <div class="foot-bottom">
-      <p>© <span id="yr">2026</span> AGY Homes · Construction partner: M S Construction Co.</p>
+      <p>© <span id="yr">2026</span> Shreeji Properties · Yamuna Vihar, Jhajhar</p>
       <p>Images are representative. Details may change; please verify before purchase.</p>
     </div>
   </div>
 </footer>
 
-<a class="wa-float" data-wa href="https://wa.me/919312150006" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+<a class="wa-float" data-wa data-requires-phone hidden href="#contact" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.1 1.1-1.1 2.7 1.2 3.1 1.3 3.3 2.3 3.5 5.5 4.9c2 .9 2.8.9 3.9.8.6-.1 1.9-.8 2.2-1.6s.3-1.4.2-1.6-.4-.2-.7-.3z"/></svg>
 </a>
 
@@ -673,18 +618,29 @@ body.no-scroll{overflow:hidden}
 </dialog>
 
 <script>
-/* ===== Contact settings: change the enquiry number here only ===== */
+/* ===== Contact settings: set the enquiry number here only =====
+   PENDING: the enquiry number has not been confirmed yet.
+   While phone is empty, the call and WhatsApp links, the floating
+   WhatsApp button and the enquiry form stay hidden or disabled.
+   When confirmed, fill in e.g. phone: '91XXXXXXXXXX' and
+   phoneLabel: '+91 XXXXX XXXXX'.                                  */
 const CONTACT = {
-  phone: '919312150006',          // country code + number, digits only
-  phoneLabel: '+91 93121 50006',
+  phone: '',                      // country code + number, digits only
+  phoneLabel: '',
   waGreeting: "Hi, I'm interested in plots at Yamuna Vihar, Jhajhar."
 };
 /* ================================================================= */
 
+const hasPhone = /^\d{10,15}$/.test(CONTACT.phone);
 const waLink = text => `https://wa.me/${CONTACT.phone}?text=${encodeURIComponent(text)}`;
-document.querySelectorAll('[data-tel]').forEach(a => a.href = 'tel:+' + CONTACT.phone);
-document.querySelectorAll('[data-phone-text]').forEach(el => el.textContent = CONTACT.phoneLabel);
-document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(CONTACT.waGreeting));
+document.querySelectorAll('[data-requires-phone]').forEach(el => el.hidden = !hasPhone);
+document.querySelectorAll('[data-phone-pending]').forEach(el => el.hidden = hasPhone);
+if (hasPhone) {
+  document.querySelectorAll('[data-tel]').forEach(a => a.href = 'tel:+' + CONTACT.phone);
+  document.querySelectorAll('[data-phone-text]').forEach(el => el.textContent = CONTACT.phoneLabel);
+  document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(CONTACT.waGreeting));
+  document.querySelector('#enquiry .form-fields').disabled = false;
+}
 document.getElementById('yr').textContent = new Date().getFullYear();
 
 /* Mobile menu */
@@ -721,6 +677,7 @@ viewer.addEventListener('close', () => { document.body.classList.remove('no-scro
 const form = document.getElementById('enquiry'), status = document.getElementById('form-status');
 form.addEventListener('submit', e => {
   e.preventDefault();
+  if (!hasPhone) return;
   const name = form.elements.name, phone = form.elements.phone;
   [name, phone].forEach(f => f.removeAttribute('aria-invalid'));
   const missing = [name, phone].filter(f => !f.value.trim());
